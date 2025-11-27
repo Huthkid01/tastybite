@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TastyBite — Order Online</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+      
+        <img src="images/logo.jpeg" alt="TastyBite logo" class="logo" />
+        <div class="brand-text">
+          <h1 class="business-name">TastyBite</h1>
+          <p class="tagline">Fresh meals • Proteins • Drinks</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="btn cta" id="jumpToMenu">Order Now</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <h2>Good food. Fast delivery.</h2>
+          <p>Select your favourites and pay with bank transfer — confirm on WhatsApp.</p>
+          <div class="hero-actions">
+            <button class="btn primary" id="orderNow">Order Your Food Now</button>
+          </div>
+        </div>
+        <div class="hero-right" aria-hidden="true">
+          <div class="hero-image"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu container" id="menu">
+      <h3 class="section-title">Menu</h3>
+
+      <div class="menu-grid">
+        <div class="menu-column">
+          <h4>Foods</h4>
+          <div class="items scrollable" id="foods-list"></div>
+        </div>
+
+        <div class="menu-column">
+          <h4>Proteins</h4>
+          <div class="items scrollable" id="proteins-list"></div>
+        </div>
+
+        <div class="menu-column">
+          <h4>Drinks</h4>
+          <div class="items scrollable" id="drinks-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="order-summary container">
+      <h3 class="section-title">Your Order</h3>
+      <div class="summary-panel">
+        <ul id="summary-list" class="summary-list" aria-live="polite"></ul>
+        <div class="summary-footer">
+          <div class="total">
+            <span>Total</span>
+            <strong id="summary-total">₦0.00</strong>
+          </div>
+          <div class="summary-actions">
+            <button class="btn ghost" id="clearAll">Clear</button>
+            <button class="btn primary" id="openCheckout">Proceed to Checkout</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Checkout Modal -->
+  <div class="modal" id="checkout-modal" aria-hidden="true">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="close-btn" id="close-modal" aria-label="Close">&times;</button>
+      <h2 id="modal-title">Checkout — Bank Details</h2>
+
+      <div class="bank-details">
+        <p><strong>Account Name:</strong> <span id="acct-name">TastyBite Ltd</span></p>
+        <p><strong>Bank:</strong> <span id="bank-name">Palmpay</span></p>
+        <p><strong>Account Number:</strong> <span id="acct-number">9151594945</span></p>
+        <p><strong>Total:</strong> <span id="modal-total">₦0.00</span></p>
+      </div>
+
+      <label for="payer-name">Your name (for confirmation)</label>
+      <input id="payer-name" type="text" placeholder="e.g. John Doe">
+
+      <label for="note">Optional note</label>
+      <input id="note" type="text" placeholder="e.g. Office lunch">
+
+      <div class="modal-actions">
+        <button class="btn ghost" id="edit-cart">Edit Selection</button>
+        <button class="btn primary" id="paid-btn">I Have Made Payment</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="left">
+        <p>&copy; <span id="year"></span> TastyBite — All rights reserved</p>
+      </div>
+      <div class="right">
+        <a href="https://wa.me/2349151594935" class="social" aria-label="WhatsApp">WhatsApp</a>
+        <a href="#" class="social" aria-label="Instagram">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
